@@ -13,21 +13,6 @@ A Streamlit prototype that indexes industrial PDF manuals, SOPs, process guides 
 - CSV export and document deletion
 - Lightweight manual retrieval-check tab
 
-## Setup
-```bash
-python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
-pip install -r requirements.txt
-streamlit run app.py
-```
-
-Semantic search downloads the embedding model on first use and may require internet. If model loading fails, keyword scores still allow retrieval; semantic scores fall back to zero.
-
-## Optional AI
-Copy `.env.example` to `.env`, add your API key, and never commit `.env`. AI responses are instructed to use retrieved excerpts only and avoid inventing process values or safety instructions.
 
 ## Limitations
 - No OCR for scanned PDFs
@@ -36,5 +21,3 @@ Copy `.env.example` to `.env`, add your API key, and never commit `.env`. AI res
 - AI responses are not a substitute for approved operating procedures or safety review
 - Retrieval check is manual and not a formal evaluation benchmark
 
-## Suggested sample documents
-Use public/authorized manuals, SOPs, equipment guides, process notes and safety documents. Do not upload confidential plant information unless authorized.
